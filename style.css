@@ -1,0 +1,19 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.kosmos {
+    width: 100%;
+    height: 100hv;
+    object-fit: cover;
+    display: block;
+}
+.memory-orb {
+    width: 100px;
+    height: 100px;
+    background: red;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+    border-radius: 50%;
+}
